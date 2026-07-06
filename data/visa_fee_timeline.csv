@@ -1,0 +1,9 @@
+date,visa,fee_aud,note
+2024-06-01,Student (500),1600,Pre-increase baseline
+2025-07-01,Student (500),2000,+25% (July 2025)
+2026-07-01,Student (500),2500,+25% (July 2026)
+2024-06-01,Graduate (485),1945,Feb 2025 baseline
+2025-02-01,Graduate (485),2235,Feb 2025 indexation
+2025-07-01,Graduate (485),2300,July 2025
+2026-03-01,Graduate (485),4600,DOUBLED (1 Mar 2026)
+2026-07-01,Graduate (485),5750,+25% (1 Jul 2026)

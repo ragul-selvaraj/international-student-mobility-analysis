@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+pycountry>=22.0
+geopandas>=0.13   # only needed to regenerate the world map
